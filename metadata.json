@@ -1,0 +1,7 @@
+{
+  "name": "Produktgenerator - Nordsec",
+  "description": "Professional tool for generating SEO-optimized product data for Nordsec, including descriptions, measurements, and meta tags using Google Search data.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
